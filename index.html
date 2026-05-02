@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade – Meu Álbum 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --crimson: #6b0d1d;
+      --crimson-dark: #4a0913;
+      --crimson-light: #8e1a2d;
+      --gold: #c9952a;
+      --gold-light: #f0c040;
+      --cream: #fdf8f0;
+      --parchment: #f5ede0;
+      --ink: #1a1008;
+      --ink-soft: #3d2e1e;
+      --muted: #8a7060;
+      --border: #d4b896;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Source Serif 4', Georgia, serif;
+      background-color: var(--cream);
+      color: var(--ink-soft);
+      line-height: 1.8;
+      font-size: 17px;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: var(--crimson-dark);
+      background-image:
+        radial-gradient(ellipse at 20% 50%, rgba(180,30,50,0.4) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 20%, rgba(100,5,15,0.6) 0%, transparent 50%);
+      padding: 60px 24px 50px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: repeating-linear-gradient(
+        45deg,
+        rgba(255,255,255,0.015) 0px,
+        rgba(255,255,255,0.015) 1px,
+        transparent 1px,
+        transparent 20px
+      );
+    }
+
+    .badge {
+      display: inline-block;
+      border: 1.5px solid rgba(201,149,42,0.6);
+      color: var(--gold-light);
+      font-family: 'Source Serif 4', serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      padding: 6px 18px;
+      border-radius: 2px;
+      margin-bottom: 22px;
+      position: relative;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(28px, 6vw, 46px);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      margin-bottom: 10px;
+      position: relative;
+    }
+
+    header h1 span {
+      color: var(--gold-light);
+    }
+
+    .header-meta {
+      color: rgba(255,255,255,0.5);
+      font-size: 13px;
+      font-style: italic;
+      font-weight: 300;
+      position: relative;
+      margin-top: 8px;
+    }
+
+    .gold-rule {
+      width: 60px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 20px auto 0;
+    }
+
+    /* ── LAYOUT ── */
+    .wrapper {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+    }
+
+    .intro-card {
+      background: var(--parchment);
+      border-left: 4px solid var(--gold);
+      border-radius: 0 8px 8px 0;
+      padding: 22px 26px;
+      margin: 40px 0 48px;
+      font-size: 15px;
+      color: var(--ink-soft);
+      font-style: italic;
+      font-weight: 300;
+    }
+
+    /* ── SECTIONS ── */
+    section {
+      margin-bottom: 44px;
+      animation: fadeUp 0.5s ease both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    section:nth-child(1) { animation-delay: 0.05s; }
+    section:nth-child(2) { animation-delay: 0.10s; }
+    section:nth-child(3) { animation-delay: 0.15s; }
+    section:nth-child(4) { animation-delay: 0.20s; }
+    section:nth-child(5) { animation-delay: 0.25s; }
+    section:nth-child(6) { animation-delay: 0.30s; }
+    section:nth-child(7) { animation-delay: 0.35s; }
+    section:nth-child(8) { animation-delay: 0.40s; }
+    section:nth-child(9) { animation-delay: 0.45s; }
+    section:nth-child(10) { animation-delay: 0.50s; }
+
+    .section-number {
+      font-family: 'Playfair Display', serif;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--crimson);
+      line-height: 1.3;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--crimson-light);
+      margin: 22px 0 10px;
+    }
+
+    p {
+      margin-bottom: 14px;
+      font-weight: 300;
+      color: var(--ink-soft);
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 14px;
+    }
+
+    ul li {
+      padding: 8px 0 8px 26px;
+      position: relative;
+      font-weight: 300;
+      border-bottom: 1px solid rgba(212,184,150,0.3);
+      font-size: 16px;
+    }
+
+    ul li:last-child { border-bottom: none; }
+
+    ul li::before {
+      content: '◆';
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-size: 8px;
+      top: 13px;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--crimson-dark);
+      text-align: center;
+      padding: 32px 24px;
+      color: rgba(255,255,255,0.45);
+      font-size: 13px;
+      font-weight: 300;
+    }
+
+    footer strong {
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      body { font-size: 15px; }
+      header { padding: 44px 20px 38px; }
+      h2 { font-size: 19px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="badge">Documento Oficial</div>
+    <h1>Política de <span>Privacidade</span></h1>
+    <p class="header-meta">Meu Álbum 2026 &nbsp;·&nbsp; Última atualização: 02 de maio de 2026</p>
+    <div class="gold-rule"></div>
+  </header>
+
+  <div class="wrapper">
+
+    <div class="intro-card">
+      Este documento descreve como o aplicativo <strong>Meu Álbum 2026</strong> trata as informações dos usuários. Leia com atenção antes de utilizar o aplicativo.
+    </div>
+
+    <section>
+      <span class="section-number">Seção 01</span>
+      <h2>Introdução</h2>
+      <p>O aplicativo Meu Álbum 2026 é desenvolvido de forma independente e tem como finalidade ajudar usuários a organizar sua coleção de figurinhas da Copa do Mundo FIFA 2026. Esta Política de Privacidade descreve como tratamos as informações no contexto do uso do aplicativo.</p>
+    </section>
+
+    <section>
+      <span class="section-number">Seção 02</span>
+      <h2>Dados Coletados</h2>
+      <h3>2.1 Dados armazenados localmente</h3>
+      <p>Todas as informações sobre suas figurinhas (coladas e repetidas) são salvas exclusivamente no armazenamento local do seu dispositivo. Esses dados não são transmitidos a nenhum servidor externo e não temos acesso a eles.</p>
+      <h3>2.2 Dados coletados por terceiros</h3>
+      <p>O aplicativo utiliza os seguintes serviços de terceiros que podem coletar dados:</p>
+      <ul>
+        <li><strong>Google AdMob</strong> – exibe anúncios personalizados. Pode coletar identificadores de dispositivo e dados de uso para personalização de anúncios, conforme a Política de Privacidade do Google.</li>
+        <li><strong>Google Firebase Firestore</strong> – utilizado para exibir a seção de promoções e colecionáveis. Pode registrar metadados de conexão, conforme a Política de Privacidade do Google.</li>
+      </ul>
+    </section>
+
+    <section>
+      <span class="section-number">Seção 03</span>
+      <h2>Finalidade do Uso dos Dados</h2>
+      <p>Os dados são utilizados exclusivamente para:</p>
+      <ul>
+        <li>Salvar o progresso do seu álbum de figurinhas no dispositivo;</li>
+        <li>Exibir promoções e ofertas de colecionáveis obtidas do Firebase;</li>
+        <li>Exibir anúncios relevantes por meio do Google AdMob.</li>
+      </ul>
+    </section>
+
+    <section>
+      <span class="section-number">Seção 04</span>
+      <h2>Compartilhamento de Dados</h2>
+      <p>Não vendemos, alugamos nem compartilhamos seus dados pessoais com terceiros, exceto na medida em que os serviços integrados ao aplicativo (Google AdMob e Firebase) o fazem de acordo com suas próprias políticas de privacidade.</p>
+    </section>
+
+    <section>
+      <span class="section-number">Seção 05</span>
+      <h2>Rastreamento e Publicidade (ATT – iOS)</h2>
+      <p>Em dispositivos iOS, o aplicativo poderá solicitar permissão para rastrear sua atividade, conforme exigido pela Apple (App Tracking Transparency Framework). Você pode recusar o rastreamento sem prejuízo ao funcionamento principal do aplicativo. Caso recuse, anúncios não personalizados continuarão sendo exibidos normalmente.</p>
+    </section>
+
+    <section>
+      <span class="section-number">Seção 06</span>
+      <h2>Direitos do Usuário</h2>
+      <p>Você pode, a qualquer momento:</p>
+      <ul>
+        <li>Apagar todos os seus dados do álbum diretamente pela opção <em>Zerar Álbum Completo</em> nas configurações do aplicativo;</li>
+        <li>Desinstalar o aplicativo para remover todos os dados locais;</li>
+        <li>Gerenciar as preferências de anúncios nas configurações do seu dispositivo.</li>
+      </ul>
+    </section>
+
+    <section>
+      <span class="section-number">Seção 07</span>
+      <h2>Privacidade de Menores</h2>
+      <p>O aplicativo não é direcionado a crianças menores de 13 anos. Não coletamos intencionalmente dados pessoais de menores de idade. Se tomarmos conhecimento de que coletamos dados de uma criança sem verificação de consentimento parental, tomamos providências para remover essas informações.</p>
+    </section>
+
+    <section>
+      <span class="section-number">Seção 08</span>
+      <h2>Segurança</h2>
+      <p>Os dados do álbum são mantidos localmente no dispositivo e protegidos pelo sistema operacional. Não realizamos transmissão de dados pessoais sensíveis. Ainda assim, nenhum método de armazenamento eletrônico é 100% seguro, e não podemos garantir segurança absoluta.</p>
+    </section>
+
+    <section>
+      <span class="section-number">Seção 09</span>
+      <h2>Alterações a esta Política</h2>
+      <p>Podemos atualizar esta Política de Privacidade periodicamente. Recomendamos verificar esta página regularmente para se manter informado sobre eventuais mudanças. O uso continuado do aplicativo após alterações implica aceitação das novas condições.</p>
+    </section>
+
+    <section>
+      <span class="section-number">Seção 10</span>
+      <h2>Contato</h2>
+      <p>Se tiver dúvidas sobre esta Política de Privacidade, entre em contato pelo e-mail disponível na página do aplicativo nas lojas App Store e Google Play.</p>
+    </section>
+
+  </div>
+
+  <footer>
+    <strong>Meu Álbum 2026</strong> &nbsp;·&nbsp; Desenvolvedor Independente &nbsp;·&nbsp; Todos os direitos reservados
+  </footer>
+
+</body>
+</html>
